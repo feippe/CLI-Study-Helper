@@ -10,9 +10,9 @@ This project is a command-line application written in TypeScript designed to hel
 
 My purpose in creating this software is to deepen my understanding of TypeScript fundamentals (such as classes, recursion, async functions, modularization, and CLI interactions) and to practice organizing a real project that runs in the terminal.
 
-### Video Demonstration (4–5 minutes)
+### Video Demonstration (5 minutes)
  
-[Video Demo](https://XXXXXXXXX)
+[Video Demo](https://https://youtu.be/__r2cf5FgRQ)
 
 ---
 
