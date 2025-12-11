@@ -1,0 +1,9 @@
+# Dependency directories
+node_modules/
+
+# TypeScript compiled output
+dist/
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
